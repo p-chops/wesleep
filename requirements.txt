@@ -1,0 +1,8 @@
+torch
+torchvision
+diffusers==0.30.3
+transformers==4.44.2
+accelerate
+pillow
+opencv-python
+safetensors
